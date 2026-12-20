@@ -1,5 +1,12 @@
 # Newest first. The homepage shows the first three; /news/ shows all.
 # Each item: title, date, text (two or three lines), and optional links.
+- title: From lm-FineWeb to Sapia
+  date: December 2026
+  text: "Sapia is lm-FineWeb scaled up and slightly modernised: from 257M parameters to 1B, and from 1.9 billion training tokens to 16 billion. It's in training on Kaggle TPUs, and closed source for now."
+  links:
+    - label: lm-FineWeb
+      url: /works/lm-fineweb/
+
 - title: tts-LJ, text to speech from scratch
   date: November 2026
   text: "I trained a text-to-speech system from scratch on a laptop GPU: a flow-matching model that turns text into a spectrogram, and a HiFi-GAN vocoder that turns it into sound. It uses no pretrained weights, aligner or phonemizer, and learned to read from plain characters alone."
